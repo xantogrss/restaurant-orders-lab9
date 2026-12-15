@@ -1,0 +1,13 @@
+Current memory: 0.004 MB
+Peak memory: 3.053 MB
+Top allocation lines:
+D:\лаби 3 курс\Професійний Python\lab9\restaurant_orders_lab09\src\restaurant_manager\analytics.py:59: size=2424 B, count=101, average=24 B
+D:\лаби 3 курс\Професійний Python\lab9\restaurant_orders_lab09\src\restaurant_manager\analytics.py:69: size=464 B, count=2, average=232 B
+D:\лаби 3 курс\Професійний Python\lab9\restaurant_orders_lab09\src\restaurant_manager\analytics.py:78: size=272 B, count=2, average=136 B
+D:\лаби 3 курс\Професійний Python\lab9\restaurant_orders_lab09\src\restaurant_manager\analytics.py:61: size=256 B, count=8, average=32 B
+D:\лаби 3 курс\Професійний Python\lab9\restaurant_orders_lab09\src\restaurant_manager\analytics.py:79: size=184 B, count=2, average=92 B
+C:\Users\OneSmiLe\AppData\Local\Python\pythoncore-3.14-64\Lib\collections\__init__.py:614: size=128 B, count=2, average=64 B
+C:\Users\OneSmiLe\AppData\Local\Python\pythoncore-3.14-64\Lib\tracemalloc.py:551: size=128 B, count=1, average=128 B
+D:\лаби 3 курс\Професійний Python\lab9\restaurant_orders_lab09\src\restaurant_manager\analytics.py:62: size=120 B, count=5, average=24 B
+D:\лаби 3 курс\Професійний Python\lab9\restaurant_orders_lab09\src\restaurant_manager\profiling.py:34: size=64 B, count=2, average=32 B
+D:\лаби 3 курс\Професійний Python\lab9\restaurant_orders_lab09\src\restaurant_manager\analytics.py:60: size=32 B, count=1, average=32 B

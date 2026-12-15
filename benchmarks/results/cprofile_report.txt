@@ -1,0 +1,33 @@
+         400575 function calls (400570 primitive calls) in 0.183 seconds
+
+   Ordered by: cumulative time
+   List reduced from 119 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.104    0.104    0.182    0.182 D:\лаби 3 курс\Професійний Python\lab9\restaurant_orders_lab09\src\restaurant_manager\analytics.py:44(analyze_orders_python)
+        5    0.034    0.007    0.062    0.012 {built-in method builtins.max}
+   300081    0.029    0.000    0.029    0.000 D:\лаби 3 курс\Професійний Python\lab9\restaurant_orders_lab09\src\restaurant_manager\analytics.py:75(<genexpr>)
+   100021    0.012    0.000    0.012    0.000 {method 'append' of 'list' objects}
+        1    0.000    0.000    0.002    0.002 C:\Users\OneSmiLe\AppData\Local\Python\pythoncore-3.14-64\Lib\collections\__init__.py:625(most_common)
+      2/1    0.000    0.000    0.002    0.002 <frozen importlib._bootstrap>:1360(_find_and_load)
+      2/1    0.000    0.000    0.002    0.002 <frozen importlib._bootstrap>:1308(_find_and_load_unlocked)
+        1    0.001    0.001    0.001    0.001 {built-in method builtins.min}
+        2    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap>:1243(_find_spec)
+      2/1    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap>:914(_load_unlocked)
+        1    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap_external>:1284(find_spec)
+        1    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap_external>:1255(_get_spec)
+        3    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1357(find_spec)
+        1    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap_external>:753(exec_module)
+        5    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:145(_path_stat)
+        5    0.001    0.000    0.001    0.000 {built-in method nt.stat}
+        1    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap_external>:826(get_code)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:947(get_data)
+      4/2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:483(_call_with_frames_removed)
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.exec}
+        1    0.000    0.000    0.000    0.000 C:\Users\OneSmiLe\AppData\Local\Python\pythoncore-3.14-64\Lib\heapq.py:1(<module>)
+       15    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:101(_path_join)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:509(_compile_bytecode)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:809(module_from_spec)
+        1    0.000    0.000    0.000    0.000 {method 'read' of '_io.BufferedReader' objects}
+
+

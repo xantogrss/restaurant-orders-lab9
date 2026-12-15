@@ -1,0 +1,32 @@
+[
+  {
+    "number": 2001,
+    "dishes": [
+      {
+        "name": "Borshch",
+        "category": "First courses",
+        "price": 120.0
+      },
+      {
+        "name": "Chicken Kyiv",
+        "category": "Main courses",
+        "price": 240.0
+      }
+    ]
+  },
+  {
+    "number": 2002,
+    "dishes": [
+      {
+        "name": "Caesar salad",
+        "category": "Salads",
+        "price": 185.0
+      },
+      {
+        "name": "Uzvar",
+        "category": "Drinks",
+        "price": 55.0
+      }
+    ]
+  }
+]
